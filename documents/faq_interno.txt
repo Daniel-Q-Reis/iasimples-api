@@ -1,0 +1,57 @@
+FAQ INTERNO — Perguntas Frequentes dos Clientes
+
+Este documento consolida as perguntas mais frequentes recebidas pelo suporte,
+com as respostas oficiais aprovadas pelo time jurídico e financeiro.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SEÇÃO 1 — REEMBOLSOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+P: O suporte pode aprovar meu reembolso diretamente?
+R: Não. O suporte pode abrir e acompanhar a solicitação de reembolso, mas a aprovação e o processamento são de responsabilidade exclusiva do setor financeiro. O prazo de resposta do financeiro é de até 2 dias úteis após o registro da solicitação.
+
+P: Qual o prazo para receber meu reembolso após a aprovação?
+R: Após a aprovação pelo setor financeiro, o prazo de processamento é de 5 a 10 dias úteis, variando conforme o método de pagamento original. Cartão de crédito pode levar até 10 dias úteis para aparecer na fatura.
+
+P: Como faço para solicitar um reembolso?
+R: Envie um e-mail para reembolsos@empresa.com com o assunto "Solicitação de Reembolso - [Número do Pedido]", incluindo: nome completo, CPF/CNPJ, número do pedido e o motivo. Você também pode abrir a solicitação diretamente pelo portal do cliente.
+
+P: Posso pedir reembolso depois de cancelar meu contrato?
+R: Sim. Após o cancelamento do contrato, o cliente tem até 15 dias corridos para solicitar o reembolso do saldo proporcional ao período não utilizado. A solicitação deve ser feita pelo e-mail reembolsos@empresa.com ou pelo portal do cliente.
+
+P: Qual o prazo máximo para solicitar reembolso?
+R: O prazo geral é de até 30 dias após o evento que originou o direito ao reembolso. Especificamente após o cancelamento do contrato, o prazo é de 15 dias.
+
+P: Quanto tempo demora o reembolso?
+R: O processo completo pode levar de 5 a 12 dias úteis: até 2 dias para o financeiro analisar a solicitação, mais 5 a 10 dias para o processamento do pagamento conforme o método utilizado.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SEÇÃO 2 — CANCELAMENTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+P: Posso cancelar meu contrato a qualquer momento?
+R: Sim. O cliente pode cancelar o contrato a qualquer momento. Com aviso prévio de 30 dias, não há custo adicional. Sem aviso prévio, aplica-se uma multa rescisória de 20% sobre o valor das mensalidades restantes.
+
+P: Cancelar tem custo?
+R: Depende da forma de cancelamento:
+   - COM aviso prévio de 30 dias: cancelamento gratuito, sem multa.
+   - SEM aviso prévio (cancelamento imediato): multa de 20% sobre o saldo restante do contrato.
+
+P: Quanto tempo demora para o cancelamento ser efetivado?
+R: Com aviso prévio: o contrato é cancelado ao final dos 30 dias. Sem aviso prévio: o cancelamento é imediato, mas a multa rescisória será cobrada.
+
+P: Após cancelar, posso continuar usando o serviço?
+R: Com aviso prévio de 30 dias, o serviço permanece ativo durante esse período. Com cancelamento imediato, o acesso é encerrado no momento da confirmação do cancelamento.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SEÇÃO 3 — SUPORTE TÉCNICO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+P: Quais são os horários de atendimento do suporte?
+R: O suporte técnico funciona em horário comercial: segunda a sexta-feira, das 08h às 18h (horário de Brasília). Fora desse horário, é possível abrir chamados pelo portal do cliente, que serão respondidos no próximo dia útil.
+
+P: O suporte resolve problemas de pagamento?
+R: O suporte pode registrar a ocorrência e orientar o cliente, mas questões financeiras (reembolsos, cobranças indevidas, faturas) são tratadas diretamente pelo setor financeiro.
+
+P: Como reportar um problema técnico grave?
+R: Entre em contato com o suporte imediatamente por e-mail ou portal. Problemas críticos têm SLA de resolução em até 4 horas úteis.

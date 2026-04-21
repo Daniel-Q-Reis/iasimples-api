@@ -1,0 +1,34 @@
+# =============================================================================
+# Dependências do Projeto — iasimples-api
+# Versões fixadas para garantir reprodutibilidade entre ambientes.
+# =============================================================================
+
+# Framework Web
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Validação de dados e configuração via variáveis de ambiente
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# SDK oficial Azure OpenAI (compatível com a API de chat completions)
+openai>=1.54.0
+
+# Busca por relevância BM25 — algoritmo clássico, leve (~20KB), sem dependências pesadas.
+# BM25 (Best Match 25) é o algoritmo padrão de busca do Elasticsearch e similares.
+# Para 3-5 documentos com terminologia específica (reembolso, cancelamento, etc.),
+# performa excelentemente sem precisar de modelos de ML ou download de gigabytes.
+rank-bm25==0.2.2
+
+# Leitura de arquivos PDF
+pdfplumber==0.11.4
+
+# Rate limiting para a API
+slowapi==0.1.9
+
+# Cliente HTTP para testes de integração
+httpx==0.28.1
+
+# Framework de testes
+pytest==8.3.4
+pytest-asyncio==0.24.0

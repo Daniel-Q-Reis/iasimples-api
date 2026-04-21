@@ -1,0 +1,43 @@
+# =============================================================================
+# docker-compose.yml — iasimples-api
+# Orquestra o container da API em ambiente Linux isolado.
+# Uso: docker compose up --build
+# =============================================================================
+
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: iasimples-api
+
+    # Porta do host:porta do container
+    ports:
+      - "8000:8000"
+
+    # Volumes para desenvolvimento:
+    # - documents: read-only, adicione docs sem reconstruir a imagem
+    # - app: hot-reload do codigo Python
+    volumes:
+      - ./documents:/app/documents:ro
+      - ./app:/app/app
+
+    # Carrega todas as variaveis do .env (secrets ficam fora do compose)
+    env_file:
+      - .env
+
+    # Ativa hot-reload para desenvolvimento
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+    # Verifica se a API esta respondendo a cada 30s
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+    restart: unless-stopped

@@ -1,0 +1,50 @@
+REGRAS DO CONTRATO DE SERVIÇOS — Versão 3.1
+
+1. VIGÊNCIA DO CONTRATO
+
+O contrato tem vigência de 12 meses a partir da data de assinatura, com renovação automática ao final de cada período, salvo comunicação de cancelamento por qualquer das partes com 30 dias de antecedência.
+
+2. CANCELAMENTO DO CONTRATO
+
+2.1 Cancelamento com aviso prévio:
+O cliente pode cancelar o contrato a qualquer momento, mediante aviso prévio de 30 dias corridos por escrito (e-mail ou portal do cliente). Neste caso, não haverá multa rescisória.
+
+2.2 Cancelamento imediato (sem aviso prévio):
+Se o cliente optar pelo cancelamento imediato sem cumprir o aviso prévio de 30 dias, será cobrada uma multa rescisória de 20% sobre o valor das mensalidades restantes até o término do contrato vigente.
+
+2.3 Cancelamento por inadimplência:
+A empresa reserva-se o direito de cancelar o contrato em caso de atraso de pagamento superior a 30 dias, sem prejuízo da cobrança dos valores devidos.
+
+3. DIREITOS DO CLIENTE APÓS O CANCELAMENTO
+
+Após o cancelamento, o cliente tem direito a:
+- Exportar seus dados armazenados na plataforma em até 30 dias.
+- Solicitar reembolso proporcional do saldo não utilizado, conforme a Política de Reembolso vigente (em até 15 dias após o cancelamento).
+- Receber comprovante do cancelamento por e-mail em até 2 dias úteis.
+
+4. OBRIGAÇÕES DO CLIENTE
+
+- Manter os dados cadastrais atualizados.
+- Efetuar os pagamentos nas datas acordadas.
+- Utilizar o serviço conforme as condições de uso.
+- Notificar a empresa sobre qualquer problema técnico em até 5 dias úteis após a ocorrência.
+
+5. OBRIGAÇÕES DA EMPRESA
+
+- Manter o serviço disponível com SLA de 99,5% de uptime mensal.
+- Fornecer suporte técnico em horário comercial (seg-sex, 08h às 18h).
+- Corrigir falhas críticas em até 4 horas úteis após o reporte.
+- Comunicar manutenções programadas com 48 horas de antecedência.
+
+6. RESPONSABILIDADE DO SUPORTE
+
+O time de suporte é responsável por:
+- Esclarecer dúvidas sobre o contrato e os serviços.
+- Registrar e acompanhar solicitações de reembolso.
+- Encaminhar pedidos de reembolso para o setor financeiro, que é o responsável pela aprovação.
+
+O suporte NÃO tem autoridade para aprovar reembolsos diretamente — essa decisão é exclusiva do setor financeiro.
+
+7. FORO
+
+Quaisquer disputas serão resolvidas no foro da comarca de São Paulo, SP.

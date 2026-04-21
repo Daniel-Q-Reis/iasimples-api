@@ -1,0 +1,49 @@
+POLÍTICA DE REEMBOLSO — Revisão 2024
+
+1. CONDIÇÕES GERAIS DE REEMBOLSO
+
+O cliente tem direito a solicitar reembolso nos seguintes casos:
+- Cancelamento do serviço dentro do prazo de arrependimento (até 7 dias corridos após a contratação), conforme o Código de Defesa do Consumidor.
+- Falha comprovada na prestação do serviço contratado.
+- Cancelamento do contrato com saldo proporcional ao período não utilizado, respeitando as regras do contrato.
+
+2. PRAZO PARA SOLICITAÇÃO DE REEMBOLSO
+
+O cliente deve solicitar o reembolso em até 30 dias corridos após o evento que gera o direito ao reembolso (cancelamento, falha, etc.).
+
+Após o cancelamento do contrato, o cliente tem até 15 dias corridos para solicitar o reembolso referente ao período não utilizado.
+
+Solicitações fora do prazo não serão aceitas.
+
+3. PRAZO DE PROCESSAMENTO
+
+Após a aprovação da solicitação, o reembolso será processado em até 5 a 10 dias úteis, dependendo do método de pagamento original:
+- Cartão de crédito: de 5 a 10 dias úteis para estorno.
+- Boleto / PIX: de 3 a 5 dias úteis para transferência bancária.
+- Débito em conta: de 5 a 7 dias úteis.
+
+4. COMO SOLICITAR O REEMBOLSO
+
+Para solicitar o reembolso, o cliente deve:
+a) Enviar um e-mail para reembolsos@empresa.com com o assunto: "Solicitação de Reembolso - [Número do Pedido]".
+b) Informar no corpo do e-mail: nome completo, número do pedido, CPF/CNPJ e o motivo da solicitação.
+c) Aguardar confirmação em até 2 dias úteis.
+
+Alternativamente, a solicitação pode ser aberta pelo portal do cliente em: cliente.empresa.com/reembolsos
+
+5. VALORES NÃO REEMBOLSÁVEIS
+
+Os seguintes itens NÃO são elegíveis para reembolso:
+- Serviços já prestados e confirmados pelo cliente.
+- Taxas de instalação ou configuração já realizadas.
+- Períodos de uso do serviço já consumidos.
+- Cancelamentos realizados com menos de 24 horas antes do início do serviço agendado.
+
+6. REEMBOLSO APÓS CANCELAMENTO DE CONTRATO
+
+Caso o cliente cancele o contrato e tenha saldo proporcional ao tempo restante, o reembolso desse saldo será concedido desde que:
+- A solicitação seja feita em até 15 dias após o cancelamento.
+- O contrato não tenha sido cancelado por inadimplência.
+- Não haja débitos pendentes com a empresa.
+
+O valor reembolsável será calculado proporcionalmente aos dias não utilizados, descontando quaisquer débitos em aberto.
